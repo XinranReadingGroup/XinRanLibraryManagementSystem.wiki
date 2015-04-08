@@ -26,7 +26,7 @@ memo:
 
 ### 登录
 /signIn
-
+0. POST 请求
 1. 请求: userName,password
 2. 响应: data:{accessToken:value}
 
@@ -34,12 +34,14 @@ memo:
 
 /signOut
 
+0. POST 请求
 2. 请求: accessToken
 2. 响应: 根据code来判断
 
 ### 注册
 /register
 
+0. POST 请求
 2. 请求: mobile,password
 2. 响应: 根据code来判断
 
@@ -53,14 +55,14 @@ memo:
 ### 搜索
 /search
 
-2. 请求: 书名(模糊查询)或者ISBN
+2. 请求: q=书名(模糊查询)或者ISBN
 2. 响应: List<Book>
 
 
 ### 捐书
 /book
 
-2. 请求: isbn,type=0 
+2. 请求: isbn,type=0,其他书籍需要的字段 
 2. 返回: 书籍详情(具体字段请参考Book类)
 2. 说明:后台根据isbn去豆瓣获取书籍信息,然后存储
 
@@ -91,19 +93,20 @@ memo:
 
 ## 附录
 ### book
-    private Long   id;
-    private Date   createdAt;
-    private Date   updatedAt;
+	 private Long    id;
+    private Date    createdAt;
+    private Date    updatedAt;
 
-    private Long   ownerId;
+    private Long    ownerUserId;
 
-    private String isbn;
-    private String title;
-    private String imgURL;
-    private String author;
-    private String memo;
+    private String  isbn;
+    private String  title;
+    private String  imgURL;
+    private String  author;
+    private String  memo;
 
-    private String donateState;
-    private String borrowStatus;
+
+    private Integer bookStatus;
+
 
 
