@@ -63,21 +63,22 @@ memo:
 /book
 
 2. 请求: isbn,type=0,其他书籍需要的字段 
-2. 返回: 书籍详情(具体字段请参考Book类)
+2. 返回: `{"code":200,"data":{"author":"海子","bookStatus":0,"createdAt":1428583319020,"id":1,"imgURL":"http://img.url","isbn":"123456Isbn","memo":"呵呵呵","title":"面朝大海","updatedAt":1428583319020}}`
 2. 说明:后台根据isbn去豆瓣获取书籍信息,然后存储
 
 ### 享书
 /book
 
 2. 请求: isbn,type=1 
-2. 返回: 书籍详情(具体字段请参考Book类)
+2. 返回: `{"code":200,"data":{"author":"海子","bookStatus":1,"createdAt":1428583319020,"id":1,"imgURL":"http://img.url","isbn":"123456Isbn","memo":"呵呵呵","title":"面朝大海","updatedAt":1428583319020}}`
 2. 说明:后台根据isbn去豆瓣获取书籍信息,然后存储
 
 ### 借书
 /book/borrow
 
 2. 请求: id 
-2. 返回: 
+2. 返回: 借阅成功 `{"code":200}` 借阅失败 `{"code":700,"data":{"memo":"borrowed already"}}`
+
 2. 说明: 需要校验只能是未捐献的书,乐观锁校验
 
 
