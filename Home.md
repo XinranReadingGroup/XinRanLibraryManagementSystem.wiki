@@ -37,7 +37,7 @@ memo:
 
 0. POST 请求
 2. 请求: accessToken
-2. 响应: 根据code来判断
+2. 响应: 成功:`{"code":200}`
 
 ### 注册
 /register
@@ -88,27 +88,8 @@ memo:
 
 2. 请求: id
 2. 返回:  
-2. 说明: 需要校验只能是自己已经借阅的书
+2. 说明: 成功:`{"code":200}` 需要校验只能是自己已经借阅的书
 
 
 
-
-## 附录
-### book
-	 private Long    id;
-    private Date    createdAt;
-    private Date    updatedAt;
-
-    private Long    ownerUserId;
-
-    private String  isbn;
-    private String  title;
-    private String  imgURL;
-    private String  author;
-    private String  memo;
-
-
-    private Integer bookStatus;
-
-
-
+ 
