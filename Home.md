@@ -28,7 +28,8 @@ memo:
 /signIn
 0. POST 请求
 1. 请求: userName,password
-2. 响应: data:{accessToken:value}
+2. 响应: 成功 `{"code":200,"data":{"accessToken":"testAccessToken"}}`
+
 
 ### 登出
 
@@ -43,7 +44,7 @@ memo:
 
 0. POST 请求
 2. 请求: mobile,password
-2. 响应: 根据code来判断
+2. 响应: 成功 `{"code":200,"data":{"accessToken":"testAccessToken"}}`
 
 
 ### 首页
