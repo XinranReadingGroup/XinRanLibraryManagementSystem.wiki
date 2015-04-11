@@ -24,27 +24,26 @@ memo:
 400 请求非法
 500 服务器异常
 
+### 注册
+
+0. POST 
+1. 请求 http://xinrandushuba.com:8080/mobile/user/signUp?userIdentifier=geecoodeer56&password=hello1234
+2. 响应: 成功 `{"code":200,"data":{"accessToken":"1q37euqdvqt2emhp5hgeyyz8"},"desc":null}`
+
+
 ### 登录
-/signIn
+
 0. POST 请求
-1. 请求: userName,password
+1. 请求: http://xinrandushuba.com:8080/mobile/user/signIn?userIdentifier=geecoodeer56&password=hello1234
 2. 响应: 成功 `{"code":200,"data":{"accessToken":"testAccessToken"}}`
 
 
 ### 登出
 
-/signOut
-
 0. POST 请求
-2. 请求: accessToken
+2. 请求: http://xinrandushuba.com:8080/mobile/user/signOut?accessToken=11xtl9eo2b9o51j22m8d0ddaxm
 2. 响应: 成功:`{"code":200}`
 
-### 注册
-/register
-
-0. POST 请求
-2. 请求: mobile,password
-2. 响应: 成功 `{"code":200,"data":{"accessToken":"testAccessToken"}}`
 
 
 ### 首页
