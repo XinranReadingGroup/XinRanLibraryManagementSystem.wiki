@@ -27,7 +27,7 @@ memo:
 ### 注册
 
 0. POST 
-1. 请求 http://xinrandushuba.com:8080/mobile/user/signUp?userIdentifier=geecoodeer56&password=hello1234
+1. 请求 http://xinrandushuba.com:8080/mobile/user/signUp?userIdentifier=geecoodeer56&password=hello1234&nickName=nickNameME
 2. 响应: 成功 `{"code":200,"data":{"accessToken":"1q37euqdvqt2emhp5hgeyyz8"},"desc":null}`
 
 
