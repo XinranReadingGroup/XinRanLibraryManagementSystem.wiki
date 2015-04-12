@@ -59,25 +59,23 @@ memo:
 2. 响应: List<Book>
 
 ### 根据ISBN获取书籍信息
-/book/isbn
+/book/isbn/{isbn}
 
 1. 请求: book/isbn/9787550244146
 
 2. 响应: {"code":200,"data":{"id":1,"createdAt":1428763706074,"updatedAt":1428763706074,"isbn":"9787550244146","title":"罗辑思维：成大事者不纠结","imgURL":"http://img3.douban.com/mpic/s28016051.jpg","author":"罗振宇","summary":"【编辑推荐】\n1、罗振宇，自媒体视频脱口秀《罗辑思维》主讲人，互联网知识型社群试水者，资深媒体人和传播专家。曾任CCTV《经济与法》《对话》制片人等。2012年底打造知识型视频脱口秀《罗辑思维》...","price":"42.00元","publisher":"北京联合出版公司"},"desc":null}
 
 ### 捐书
-/book
+/book/donate/{bookId}
 
-2. 请求: isbn,type=0,其他书籍需要的字段 
-2. 返回: `{"code":200,"data":{"author":"海子","bookStatus":0,"createdAt":1428583319020,"id":1,"imgURL":"http://img.url","isbn":"123456Isbn","memo":"呵呵呵","title":"面朝大海","updatedAt":1428583319020}}`
-2. 说明:后台根据isbn去豆瓣获取书籍信息,然后存储
+2. 请求: /book/donate/1?loc=1&phone=13333333333
+2. 返回: {"code":200,"data":{"id":2,"createdAt":1428767063050,"updatedAt":1428767063050,"bookId":1,"bookStatus":1,"ownerUserId":null,"ownerPhone":"13656637685","location":1,"onStockDate":1428767063050,"offStockDate":null,"borrowStatus":0},"desc":null}
 
 ### 享书
-/book
+/book/share/{bookId}
 
-2. 请求: isbn,type=1 
-2. 返回: `{"code":200,"data":{"author":"海子","bookStatus":1,"createdAt":1428583319020,"id":1,"imgURL":"http://img.url","isbn":"123456Isbn","memo":"呵呵呵","title":"面朝大海","updatedAt":1428583319020}}`
-2. 说明:后台根据isbn去豆瓣获取书籍信息,然后存储
+2. 请求: /book/share/1?loc=1&phone=13333333333
+2. 返回: {"code":200,"data":{"id":2,"createdAt":1428767063050,"updatedAt":1428767063050,"bookId":1,"bookStatus":1,"ownerUserId":null,"ownerPhone":"13656637685","location":1,"onStockDate":1428767063050,"offStockDate":null,"borrowStatus":0},"desc":null}
 
 ### 借书
 /book/borrow
