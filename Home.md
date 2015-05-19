@@ -187,6 +187,9 @@
 ```
 需要校验只能是自己已经借阅的书
 
+### 通过bookId获取书籍详情
+请求示例
 
-
- 
+```
+http://xinrandushuba.com/mobile/book/detail/1
+```
