@@ -193,3 +193,30 @@
 ```
 http://xinrandushuba.com/mobile/book/detail/1
 ```
+返回结果
+
+```
+{
+    "code": 200,
+    "data": {
+        "onOffStockRecord": {
+            "id": 1,
+            "createdAt": 1431923594000,
+            "updatedAt": 1431923594000,
+            "bookId": 3,
+            "bookType": 0,
+            "ownerUserId": null,
+            "ownerPhone": "13333333333",
+            "location": 1,
+            "onStockDate": 1431923594000,
+            "offStockDate": null,
+            "borrowId": null,
+            "borrowUserId": null,
+            "borrowStatus": 0,
+            "book": null
+        },
+        "book": null
+    },
+    "desc": null
+}
+```
