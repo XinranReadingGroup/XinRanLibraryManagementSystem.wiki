@@ -193,9 +193,12 @@ BookDetail(Book=Book(id=1, createdAt=Sat May 02 17:21:20 CST 2015, updatedAt=Sat
 2. 返回: 见 捐书接口的返回值 
 
 ### 其他一些web页面请求
-/book/share/new  享书页面
-/book/donate/new 捐书页面
-/book/donate/records 享书记录请求
-/book/share/records	 捐书记录请求 
-/book/return/records 还书记录请求
-/book/borrow/records 借书记录请求
+1. /book/share/new  享书页面
+2. /book/donate/new 捐书页面
+3. /book/donate/records 享书记录请求
+4. /book/share/records	 捐书记录请求 
+5. /book/return/records 还书记录请求
+6. /book/borrow/records 借书记录请求
+7. /book/location/provinces 获取省份地址
+8. /book/location/cities/province=?
+9. 
