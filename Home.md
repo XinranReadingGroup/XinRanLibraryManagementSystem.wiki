@@ -201,4 +201,4 @@ BookDetail(Book=Book(id=1, createdAt=Sat May 02 17:21:20 CST 2015, updatedAt=Sat
 6. /book/borrow/records 借书记录请求
 7. /book/location/provinces 获取省份地址
 8. /book/location/cities/province=?
-9. 
+9. /book/offstock/{stockId}
