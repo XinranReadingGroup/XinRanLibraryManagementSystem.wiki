@@ -202,3 +202,6 @@ BookDetail(Book=Book(id=1, createdAt=Sat May 02 17:21:20 CST 2015, updatedAt=Sat
 7. /book/location/provinces 获取省份地址
 8. /book/location/cities/province=?
 9. /book/offstock/{stockId}
+10. /book/location/provinces/   省份列表
+11. /book/location/provinces/1/cities 城市列表
+12. /book/location/cities/1000/counties 区县列表
