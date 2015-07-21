@@ -193,15 +193,16 @@ BookDetail(Book=Book(id=1, createdAt=Sat May 02 17:21:20 CST 2015, updatedAt=Sat
 2. 返回: 见 捐书接口的返回值 
 
 ### 其他一些web页面请求
-1. /book/share/new  享书页面
-2. /book/donate/new 捐书页面
-3. /book/donate/records 享书记录请求
-4. /book/share/records	 捐书记录请求 
-5. /book/return/records 还书记录请求
-6. /book/borrow/records 借书记录请求
-7. /book/location/provinces 获取省份地址
-8. /book/location/cities/province=?
-9. /book/offstock/{stockId}
-10. /book/location/provinces/   省份列表
-11. /book/location/provinces/1/cities 城市列表
-12. /book/location/cities/1000/counties 区县列表
+1. http://www.xinrandushuba.com/book/share/new  享书页面
+2. http://www.xinrandushuba.com/book/donate/new 捐书页面
+3. http://www.xinrandushuba.com/book/donate/records 享书记录请求
+4. http://www.xinrandushuba.com/book/share/records	 捐书记录请求 
+5. http://www.xinrandushuba.com/book/return/records 还书记录请求
+6. http://www.xinrandushuba.com/book/borrow/records 借书记录请求
+7. http://www.xinrandushuba.com/book/location/provinces 获取省份地址
+8. http://www.xinrandushuba.com/book/location/cities/province=?
+9. http://www.xinrandushuba.com/book/offstock/{stockId}
+10. http://www.xinrandushuba.com/book/location/provinces/   省份列表
+11. http://www.xinrandushuba.com/book/location/provinces/1/cities 城市列表
+12. http://www.xinrandushuba.com/book/location/cities/1000/counties 区县列表
+13. http://www.xinrandushuba.com/book/address/add?province=1&city=1000&county=100000
