@@ -76,6 +76,19 @@
 }
 ```
 
+### 编辑用户请求
+
+0. POST 请求
+2. 请求: /user/{userId}/profile
+3. 参数key:userId,area,nickName,imgId
+3. 响应: 成功:
+
+```
+{
+    "code": 200
+}
+```
+
 ### 首页
 
 
