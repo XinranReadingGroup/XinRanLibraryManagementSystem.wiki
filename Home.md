@@ -217,5 +217,8 @@ BookDetail(Book=Book(id=1, createdAt=Sat May 02 17:21:20 CST 2015, updatedAt=Sat
 9. http://www.xinrandushuba.com/book/offstock/{stockId}
 10. http://www.xinrandushuba.com/book/location/provinces/   省份列表
 11. http://www.xinrandushuba.com/book/location/provinces/1/cities 城市列表
+    http://www.xinrandushuba.com/book/location/provinces/{province}/cities
 12. http://www.xinrandushuba.com/book/location/cities/1000/counties 区县列表
+    http://www.xinrandushuba.com/book/location/cities/{city}/counties
 13. http://www.xinrandushuba.com/book/address/add?province=1&city=1000&county=100000
+
