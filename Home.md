@@ -205,6 +205,175 @@ BookDetail(Book=Book(id=1, createdAt=Sat May 02 17:21:20 CST 2015, updatedAt=Sat
 2. 请求: /book/detail/98
 2. 返回: 见 捐书接口的返回值 
 
+### 查询所有图书地址接口
+
+2. 请求: /book/address/query
+2. 返回:  
+
+
+```
+{
+	"code": 200,
+	"data": [{
+		"id": 1,
+		"createdAt": "2015-11-23 03:53:39",
+		"updatedAt": "2015-11-23 04:02:54",
+		"lat": 0.0,
+		"lng": 0.0,
+		"type": "123",
+		"userId": 123,
+		"province": "zhejiang",
+		"city": "hangzhou",
+		"county": "zhongguo",
+		"detail": ""
+	}, {
+		"id": 3,
+		"createdAt": "2015-11-24 12:14:40",
+		"updatedAt": "2015-11-24 12:14:40",
+		"lat": null,
+		"lng": null,
+		"type": null,
+		"userId": 2,
+		"province": null,
+		"city": null,
+		"county": null,
+		"detail": null
+	}],
+	"desc": null
+}
+```
+
+### 增加地址信息
+
+1. 请求: book/address/add?province=shandong&country=china&city=hangzhou&detail=wangshanglu699
+2. 返回: 
+
+```
+{
+	"code": 200,
+	"data": {
+		"id": 7,
+		"createdAt": "2015-12-13 05:06:03",
+		"updatedAt": "2015-12-13 05:06:03",
+		"lat": null,
+		"lng": null,
+		"type": null,
+		"userId": 2,
+		"province": "shandong",
+		"city": "hangzhou",
+		"county": null,
+		"detail": "wangshanglu699"
+	},
+	"desc": null
+}
+```
+
+### 修改地址信息
+
+1. 请求: /book/address/update?id=7&province=shandong&country=lishui&city=hangzhou&detail=wangshanglu699
+2. 返回: 
+
+```
+{"code":200,"data":1,"desc":null}
+```
+
+### 删除地址信息
+
+1. 请求: /book/address/delete?id=7
+2. 返回: 
+
+```
+{"code":200,"data":1,"desc":null}
+```
+
+### 查询省份列表
+
+1. 请求: http://localhost:8080/book/location/provinces/
+2. 返回: 
+
+```
+{
+	"code": 200,
+	"data": [{
+		"id": 4,
+		"createdAt": "2015-11-24 12:15:22",
+		"updatedAt": "2015-11-24 12:15:22",
+		"lat": null,
+		"lng": null,
+		"type": null,
+		"userId": 2,
+		"province": "shandong",
+		"city": "hangzhou",
+		"county": null,
+		"detail": null
+	}, {
+		"id": 1,
+		"createdAt": "2015-11-23 03:53:39",
+		"updatedAt": "2015-11-23 04:02:54",
+		"lat": 0.0,
+		"lng": 0.0,
+		"type": "123",
+		"userId": 123,
+		"province": "zhejiang",
+		"city": "hangzhou",
+		"county": "zhongguo",
+		"detail": ""
+	}],
+	"desc": null
+}
+```
+### 查询城市列表
+
+1. 请求: http://localhost:8080/book/location/provinces/{province}/cities
+	参数 省
+2. 返回:  该省下所有的城市
+
+```
+{
+	"code": 200,
+	"data": [{
+		"id": 1,
+		"createdAt": "2015-11-23 03:53:39",
+		"updatedAt": "2015-11-23 04:02:54",
+		"lat": 0.0,
+		"lng": 0.0,
+		"type": "123",
+		"userId": 123,
+		"province": "zhejiang",
+		"city": "hangzhou",
+		"county": "zhongguo",
+		"detail": ""
+	}],
+	"desc": null
+}
+```
+
+### 查询乡列表
+
+1. 请求: http://localhost:8080/book/location/cities/{city}/counties	参数城市
+2. 返回: 该城市下所有的乡
+
+```
+{
+	"code": 200,
+	"data": [{
+		"id": 1,
+		"createdAt": "2015-11-23 03:53:39",
+		"updatedAt": "2015-11-23 04:02:54",
+		"lat": 0.0,
+		"lng": 0.0,
+		"type": "123",
+		"userId": 123,
+		"province": "zhejiang",
+		"city": "hangzhou",
+		"county": "zhongguo",
+		"detail": ""
+	}],
+	"desc": null
+}
+```
+
+
 ### 其他一些web页面请求
 1. http://www.xinrandushuba.com/book/share/new  享书页面
 2. http://www.xinrandushuba.com/book/donate/new 捐书页面
@@ -221,4 +390,6 @@ BookDetail(Book=Book(id=1, createdAt=Sat May 02 17:21:20 CST 2015, updatedAt=Sat
 12. http://www.xinrandushuba.com/book/location/cities/1000/counties 区县列表
     http://www.xinrandushuba.com/book/location/cities/{city}/counties
 13. http://www.xinrandushuba.com/book/address/add?province=1&city=1000&county=100000
+14. http://www.xinrandushuba.com/book/location/new  获取所有地址页面
+
 
