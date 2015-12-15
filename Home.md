@@ -391,5 +391,7 @@ BookDetail(Book=Book(id=1, createdAt=Sat May 02 17:21:20 CST 2015, updatedAt=Sat
     http://www.xinrandushuba.com/book/location/cities/{city}/counties
 13. http://www.xinrandushuba.com/book/address/add?province=1&city=1000&county=100000
 14. http://www.xinrandushuba.com/book/location/new  获取所有地址页面
-
-
+15. http://www.xinrandushuba.com/admin/activities 管理员活动管理页
+16. http://www.xinrandushuba.com/admin/activity/new 管理员添加活动页
+17. http://www.xinrandushuba.com/mobile/activities?status=available&pageSize=?&pageNo=? 获取用户可以参与的活动
+18. http://www.xinrandushuba.com/mobile/activity/convert/{activityId} 积分兑换某个活动接口
