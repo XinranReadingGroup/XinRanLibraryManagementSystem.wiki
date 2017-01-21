@@ -80,7 +80,7 @@
 
 0. POST 请求
 2. 请求: /user/{userId}/profile
-3. 参数key:userId,area,nickName,imgId
+3. 参数key:userId,area,nickName,imgId,signature
 3. 响应: 成功:
 
 ```
