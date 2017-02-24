@@ -79,8 +79,8 @@
 ### 编辑用户请求
 
 0. POST 请求
-2. 请求: /user/{userId}/profile
-3. 参数key:userId,area,nickName,imgId,signature
+2. 请求: /user//profile
+3. 参数key:userId,area,nickName,signature
 3. 响应: 成功:
 
 ```
@@ -126,7 +126,7 @@
 
 ### 捐书请求
 
-2. 请求: book/donate/1?location=1  1 bookId, location 书籍所在地
+2. 请求: book/donate/1?location=1&qrCode=xxxx 1 bookId, location 书籍所在地
 2. 返回: 下面是格式是BookDetail的toString()方法返回值
 
 ```
