@@ -166,7 +166,7 @@ BookDetail(Book=Book(id=1, createdAt=Sat May 02 17:21:20 CST 2015, updatedAt=Sat
 
 ### 借书请求
 
-2. 请求: book/borrow/98 
+2. 请求: book/borrow?qrCode=xxx 
 2. 返回: 借阅成功 
 ```
 {
@@ -189,7 +189,7 @@ BookDetail(Book=Book(id=1, createdAt=Sat May 02 17:21:20 CST 2015, updatedAt=Sat
 
 ### 还书请求
 
-2. 请求: /book/return/98
+2. 请求: /book/return?qrCode=xxx
 2. 返回:  
 
 
